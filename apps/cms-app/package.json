@@ -1,0 +1,12 @@
+{
+  "name": "cms-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "echo \"TODO: wire CMS dev server\"",
+    "build": "echo \"TODO: CMS build\"",
+    "lint": "echo \"TODO: add lint command\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
